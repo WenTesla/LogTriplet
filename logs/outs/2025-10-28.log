@@ -1,0 +1,292 @@
+2025-10-28 11:25:05 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-28 11:25:05 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-28 11:25:05 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.2, 序列增强：0.2
+2025-10-28 11:26:08 - [训练] - INFO - train:76 - Epoch 1/10, 平均损失: 0.5247, 平均交叉熵损失: 0.4576, 平均三元组损失: 0.7713
+2025-10-28 11:27:13 - [训练] - INFO - train:76 - Epoch 2/10, 平均损失: 0.4114, 平均交叉熵损失: 0.3672, 平均三元组损失: 0.4499
+2025-10-28 11:28:18 - [训练] - INFO - train:76 - Epoch 3/10, 平均损失: 0.3644, 平均交叉熵损失: 0.3393, 平均三元组损失: 0.2076
+2025-10-28 11:29:24 - [训练] - INFO - train:76 - Epoch 4/10, 平均损失: 0.3266, 平均交叉熵损失: 0.3094, 平均三元组损失: 0.1130
+2025-10-28 11:30:30 - [训练] - INFO - train:76 - Epoch 5/10, 平均损失: 0.2958, 平均交叉熵损失: 0.2835, 平均三元组损失: 0.0508
+2025-10-28 11:31:36 - [训练] - INFO - train:76 - Epoch 6/10, 平均损失: 0.2704, 平均交叉熵损失: 0.2603, 平均三元组损失: 0.0254
+2025-10-28 11:32:42 - [训练] - INFO - train:76 - Epoch 7/10, 平均损失: 0.2499, 平均交叉熵损失: 0.2409, 平均三元组损失: 0.0182
+2025-10-28 11:33:48 - [训练] - INFO - train:76 - Epoch 8/10, 平均损失: 0.2314, 平均交叉熵损失: 0.2233, 平均三元组损失: 0.0140
+2025-10-28 11:34:55 - [训练] - INFO - train:76 - Epoch 9/10, 平均损失: 0.2160, 平均交叉熵损失: 0.2082, 平均三元组损失: 0.0144
+2025-10-28 11:36:01 - [训练] - INFO - train:76 - Epoch 10/10, 平均损失: 0.2008, 平均交叉熵损失: 0.1937, 平均三元组损失: 0.0128
+2025-10-28 11:37:26 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 11:37:26 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 11:37:26 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 12:06:50 - [测试] - INFO - test:94 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 564699
+混淆矩阵 - TP: 14032, TN: 550667, FP: 1976, FN: 2635
+精确率(Precision): 0.8766
+召回率(Recall): 0.8419
+F1分数: 0.8589
+
+2025-10-28 12:13:45 - [测试] - INFO - test:147 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/triplet_model.pth
+2025-10-28 12:14:14 - [测试] - INFO - test:147 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/2025_10_27/triplet_model.pth
+2025-10-28 12:14:26 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 12:14:26 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 12:14:26 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 12:43:49 - [测试] - INFO - test:94 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 567473
+混淆矩阵 - TP: 15173, TN: 552300, FP: 343, FN: 1494
+精确率(Precision): 0.9779
+召回率(Recall): 0.9104
+F1分数: 0.9429
+
+2025-10-28 13:56:56 - [测试] - INFO - test:147 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/2025_10_27/triplet_model_epoch_6.pth
+2025-10-28 13:57:07 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 13:57:07 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 13:57:07 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 13:58:03 - [测试] - INFO - test:147 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/2025_10_26/triplet_model_epoch_6.pth
+2025-10-28 13:58:15 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 13:58:15 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 13:58:15 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 14:00:10 - [测试] - INFO - test:147 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/2025_10_26/triplet_model_epoch_6.pth
+2025-10-28 14:00:22 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 14:00:22 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 14:00:22 - config - INFO - triplet_dataset:298 - batch_size：512, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 14:29:04 - [测试] - INFO - test:94 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 568682
+混淆矩阵 - TP: 16393, TN: 552289, FP: 354, FN: 274
+精确率(Precision): 0.9789
+召回率(Recall): 0.9836
+F1分数: 0.9812
+
+2025-10-28 14:34:30 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-28 14:34:30 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-28 14:34:30 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.2, 序列增强：0.2
+2025-10-28 14:45:31 - [训练] - INFO - train:112 - 配置参数{'train_batch_size': 256, 'test_batch_size': 256, 'max_seq_len': 128, 'learning_rate': 0.0001, 'weight_decay': 1e-05, 'vocab_size': 50, 'feat_dim': 512, 'sup_ratio': 1.0, 'noise_ratio': 0.0, 'semantic_evo_ratio': 0.2, 'sequence_evo_ratio': 0.2, 'num_epochs': 10, 'fusion_method': 'concat', 'lambda_triplet': 1.0, 'margin': 1.0, 'temperature': 0.5}
+2025-10-28 14:48:18 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/triplet_model.pth
+2025-10-28 14:48:29 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 14:48:29 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 14:48:29 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 15:17:57 - [测试] - INFO - test:96 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 566815
+混淆矩阵 - TP: 16162, TN: 550653, FP: 1990, FN: 505
+精确率(Precision): 0.8904
+召回率(Recall): 0.9697
+F1分数: 0.9283
+
+2025-10-28 15:19:33 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-28 15:19:33 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-28 15:19:33 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.1
+2025-10-28 15:20:15 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-28 15:20:15 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-28 15:20:15 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.1
+2025-10-28 15:20:44 - [训练] - INFO - train:58 - 批次 10, 损失: 0.5053, 交叉熵损失: 0.4368, 三元组损失: 0.7932
+2025-10-28 15:21:12 - [训练] - INFO - train:58 - 批次 20, 损失: 0.4415, 交叉熵损失: 0.3846, 三元组损失: 0.6196
+2025-10-28 15:21:19 - [训练] - INFO - train:76 - Epoch 1/10, 平均损失: 0.5223, 平均交叉熵损失: 0.4555, 平均三元组损失: 0.7649
+2025-10-28 15:21:49 - [训练] - INFO - train:58 - 批次 10, 损失: 0.4107, 交叉熵损失: 0.3692, 三元组损失: 0.4199
+2025-10-28 15:22:17 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3939, 交叉熵损失: 0.3629, 三元组损失: 0.2896
+2025-10-28 15:22:25 - [训练] - INFO - train:76 - Epoch 2/10, 平均损失: 0.4072, 平均交叉熵损失: 0.3672, 平均三元组损失: 0.4031
+2025-10-28 15:22:55 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3663, 交叉熵损失: 0.3427, 三元组损失: 0.1826
+2025-10-28 15:23:23 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3425, 交叉熵损失: 0.3234, 三元组损失: 0.1333
+2025-10-28 15:23:31 - [训练] - INFO - train:76 - Epoch 3/10, 平均损失: 0.3652, 平均交叉熵损失: 0.3423, 平均三元组损失: 0.1786
+2025-10-28 15:24:01 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3413, 交叉熵损失: 0.3223, 三元组损失: 0.1367
+2025-10-28 15:24:29 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3350, 交叉熵损失: 0.3181, 三元组损失: 0.1074
+2025-10-28 15:24:37 - [训练] - INFO - train:76 - Epoch 4/10, 平均损失: 0.3339, 平均交叉熵损失: 0.3170, 平均三元组损失: 0.1014
+2025-10-28 15:25:08 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3214, 交叉熵损失: 0.3056, 三元组损失: 0.0873
+2025-10-28 15:25:36 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3024, 交叉熵损失: 0.2881, 三元组损失: 0.0646
+2025-10-28 15:25:43 - [训练] - INFO - train:76 - Epoch 5/10, 平均损失: 0.3025, 平均交叉熵损失: 0.2883, 平均三元组损失: 0.0694
+2025-10-28 15:26:14 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2702, 交叉熵损失: 0.2581, 三元组损失: 0.0446
+2025-10-28 15:26:42 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2575, 交叉熵损失: 0.2469, 三元组损失: 0.0202
+2025-10-28 15:26:50 - [训练] - INFO - train:76 - Epoch 6/10, 平均损失: 0.2729, 平均交叉熵损失: 0.2607, 平均三元组损失: 0.0408
+2025-10-28 15:27:20 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2451, 交叉熵损失: 0.2353, 三元组损失: 0.0172
+2025-10-28 15:27:49 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2379, 交叉熵损失: 0.2274, 三元组损失: 0.0208
+2025-10-28 15:27:56 - [训练] - INFO - train:76 - Epoch 7/10, 平均损失: 0.2491, 平均交叉熵损失: 0.2386, 平均三元组损失: 0.0222
+2025-10-28 15:28:27 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2304, 交叉熵损失: 0.2218, 三元组损失: 0.0125
+2025-10-28 15:28:55 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2293, 交叉熵损失: 0.2198, 三元组损失: 0.0184
+2025-10-28 15:29:03 - [训练] - INFO - train:76 - Epoch 8/10, 平均损失: 0.2296, 平均交叉熵损失: 0.2203, 平均三元组损失: 0.0158
+2025-10-28 15:29:33 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2294, 交叉熵损失: 0.2178, 三元组损失: 0.0409
+2025-10-28 15:30:02 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2137, 交叉熵损失: 0.2056, 三元组损失: 0.0134
+2025-10-28 15:30:09 - [训练] - INFO - train:76 - Epoch 9/10, 平均损失: 0.2132, 平均交叉熵损失: 0.2047, 平均三元组损失: 0.0137
+2025-10-28 15:30:40 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2076, 交叉熵损失: 0.1981, 三元组损失: 0.0263
+2025-10-28 15:31:08 - [训练] - INFO - train:58 - 批次 20, 损失: 0.1877, 交叉熵损失: 0.1803, 三元组损失: 0.0106
+2025-10-28 15:31:16 - [训练] - INFO - train:76 - Epoch 10/10, 平均损失: 0.1986, 平均交叉熵损失: 0.1907, 平均三元组损失: 0.0125
+2025-10-28 15:31:16 - [训练] - INFO - train:112 - 配置参数{'train_batch_size': 256, 'test_batch_size': 256, 'max_seq_len': 128, 'learning_rate': 0.0001, 'weight_decay': 1e-05, 'vocab_size': 50, 'feat_dim': 512, 'sup_ratio': 1.0, 'noise_ratio': 0.0, 'semantic_evo_ratio': 0.3, 'sequence_evo_ratio': 0.1, 'num_epochs': 10, 'fusion_method': 'concat', 'lambda_triplet': 1.0, 'margin': 1.0, 'temperature': 0.5}
+2025-10-28 15:32:09 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/triplet_model.pth
+2025-10-28 15:32:21 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 15:32:21 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 15:32:21 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 16:01:50 - [测试] - INFO - test:96 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 566768
+混淆矩阵 - TP: 16116, TN: 550652, FP: 1991, FN: 551
+精确率(Precision): 0.8900
+召回率(Recall): 0.9669
+F1分数: 0.9269
+
+2025-10-28 16:03:58 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-28 16:03:58 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-28 16:03:58 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 16:06:55 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/triplet_model_epoch_6.pth
+2025-10-28 16:07:07 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 16:07:07 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 16:07:07 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 16:21:49 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 16:21:49 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 16:21:49 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 16:53:24 - [测试] - INFO - test:96 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 565912
+混淆矩阵 - TP: 15255, TN: 550657, FP: 1986, FN: 1412
+精确率(Precision): 0.8848
+召回率(Recall): 0.9153
+F1分数: 0.8998
+
+2025-10-28 16:56:12 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-28 16:56:12 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-28 16:56:12 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.0
+2025-10-28 16:57:16 - [训练] - INFO - train:58 - 批次 10, 损失: 0.5140, 交叉熵损失: 0.4469, 三元组损失: 0.7747
+2025-10-28 16:58:16 - [训练] - INFO - train:58 - 批次 20, 损失: 0.4673, 交叉熵损失: 0.4083, 三元组损失: 0.6501
+2025-10-28 16:58:32 - [训练] - INFO - train:76 - Epoch 1/10, 平均损失: 0.5375, 平均交叉熵损失: 0.4714, 平均三元组损失: 0.7570
+2025-10-28 16:59:36 - [训练] - INFO - train:58 - 批次 10, 损失: 0.4176, 交叉熵损失: 0.3823, 三元组损失: 0.3492
+2025-10-28 17:00:36 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3898, 交叉熵损失: 0.3662, 三元组损失: 0.2046
+2025-10-28 17:00:52 - [训练] - INFO - train:76 - Epoch 2/10, 平均损失: 0.4122, 平均交叉熵损失: 0.3792, 平均三元组损失: 0.3198
+2025-10-28 17:01:55 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3792, 交叉熵损失: 0.3576, 三元组损失: 0.1940
+2025-10-28 17:02:56 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3569, 交叉熵损失: 0.3361, 三元组损失: 0.1811
+2025-10-28 17:03:12 - [训练] - INFO - train:76 - Epoch 3/10, 平均损失: 0.3724, 平均交叉熵损失: 0.3513, 平均三元组损失: 0.1791
+2025-10-28 17:04:16 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3410, 交叉熵损失: 0.3226, 三元组损失: 0.1506
+2025-10-28 17:05:17 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3377, 交叉熵损失: 0.3217, 三元组损失: 0.1050
+2025-10-28 17:05:33 - [训练] - INFO - train:76 - Epoch 4/10, 平均损失: 0.3416, 平均交叉熵损失: 0.3230, 平均三元组损失: 0.1483
+2025-10-28 17:06:35 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3091, 交叉熵损失: 0.2939, 三元组损失: 0.1019
+2025-10-28 17:07:36 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3009, 交叉熵损失: 0.2882, 三元组损失: 0.0823
+2025-10-28 17:07:52 - [训练] - INFO - train:76 - Epoch 5/10, 平均损失: 0.3116, 平均交叉熵损失: 0.2963, 平均三元组损失: 0.1092
+2025-10-28 17:08:55 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2774, 交叉熵损失: 0.2653, 三元组损失: 0.0722
+2025-10-28 17:09:56 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2718, 交叉熵损失: 0.2603, 三元组损失: 0.0599
+2025-10-28 17:10:12 - [训练] - INFO - train:76 - Epoch 6/10, 平均损失: 0.2826, 平均交叉熵损失: 0.2705, 平均三元组损失: 0.0669
+2025-10-28 17:11:15 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2658, 交叉熵损失: 0.2560, 三元组损失: 0.0380
+2025-10-28 17:12:16 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2452, 交叉熵损失: 0.2355, 三元组损失: 0.0417
+2025-10-28 17:12:32 - [训练] - INFO - train:76 - Epoch 7/10, 平均损失: 0.2568, 平均交叉熵损失: 0.2470, 平均三元组损失: 0.0419
+2025-10-28 17:13:36 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2493, 交叉熵损失: 0.2396, 三元组损失: 0.0439
+2025-10-28 17:14:37 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2314, 交叉熵损失: 0.2228, 三元组损失: 0.0304
+2025-10-28 17:14:53 - [训练] - INFO - train:76 - Epoch 8/10, 平均损失: 0.2367, 平均交叉熵损失: 0.2280, 平均三元组损失: 0.0307
+2025-10-28 17:15:57 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2159, 交叉熵损失: 0.2088, 三元组损失: 0.0197
+2025-10-28 17:16:57 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2184, 交叉熵损失: 0.2102, 三元组损失: 0.0263
+2025-10-28 17:17:13 - [训练] - INFO - train:76 - Epoch 9/10, 平均损失: 0.2188, 平均交叉熵损失: 0.2115, 平均三元组损失: 0.0199
+2025-10-28 17:18:16 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2074, 交叉熵损失: 0.2000, 三元组损失: 0.0178
+2025-10-28 17:19:17 - [训练] - INFO - train:58 - 批次 20, 损失: 0.1929, 交叉熵损失: 0.1872, 三元组损失: 0.0057
+2025-10-28 17:19:33 - [训练] - INFO - train:76 - Epoch 10/10, 平均损失: 0.2027, 平均交叉熵损失: 0.1958, 平均三元组损失: 0.0191
+2025-10-28 17:19:33 - [训练] - INFO - train:112 - 配置参数{'train_batch_size': 256, 'test_batch_size': 256, 'max_seq_len': 128, 'learning_rate': 0.0001, 'weight_decay': 1e-05, 'vocab_size': 50, 'feat_dim': 512, 'sup_ratio': 1.0, 'noise_ratio': 0.0, 'semantic_evo_ratio': 0.3, 'sequence_evo_ratio': 0.0, 'num_epochs': 10, 'fusion_method': 'concat', 'lambda_triplet': 1.0, 'margin': 1.0, 'temperature': 0.5}
+2025-10-28 17:22:28 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/triplet_model.pth
+2025-10-28 17:22:47 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 17:22:47 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 17:22:47 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 17:52:15 - [测试] - INFO - test:96 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 566839
+混淆矩阵 - TP: 16187, TN: 550652, FP: 1991, FN: 480
+精确率(Precision): 0.8905
+召回率(Recall): 0.9712
+F1分数: 0.9291
+
+2025-10-28 18:37:17 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-28 18:37:17 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-28 18:37:17 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.2, 序列增强：0.05
+2025-10-28 18:37:46 - [训练] - INFO - train:58 - 批次 10, 损失: 0.5826, 交叉熵损失: 0.5094, 三元组损失: 0.8656
+2025-10-28 18:38:13 - [训练] - INFO - train:58 - 批次 20, 损失: 0.4854, 交叉熵损失: 0.4208, 三元组损失: 0.7456
+2025-10-28 18:38:20 - [训练] - INFO - train:76 - Epoch 1/10, 平均损失: 0.5862, 平均交叉熵损失: 0.5151, 平均三元组损失: 0.8343
+2025-10-28 18:38:50 - [训练] - INFO - train:58 - 批次 10, 损失: 0.4342, 交叉熵损失: 0.3807, 三元组损失: 0.5906
+2025-10-28 18:39:18 - [训练] - INFO - train:58 - 批次 20, 损失: 0.4056, 交叉熵损失: 0.3626, 三元组损失: 0.4510
+2025-10-28 18:39:25 - [训练] - INFO - train:76 - Epoch 2/10, 平均损失: 0.4342, 平均交叉熵损失: 0.3823, 平均三元组损失: 0.5668
+2025-10-28 18:39:55 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3901, 交叉熵损失: 0.3545, 三元组损失: 0.3490
+2025-10-28 18:40:23 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3770, 交叉熵损失: 0.3481, 三元组损失: 0.2576
+2025-10-28 18:40:30 - [训练] - INFO - train:76 - Epoch 3/10, 平均损失: 0.3868, 平均交叉熵损失: 0.3535, 平均三元组损失: 0.3196
+2025-10-28 18:41:01 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3527, 交叉熵损失: 0.3309, 三元组损失: 0.1668
+2025-10-28 18:41:29 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3424, 交叉熵损失: 0.3239, 三元组损失: 0.1193
+2025-10-28 18:41:36 - [训练] - INFO - train:76 - Epoch 4/10, 平均损失: 0.3499, 平均交叉熵损失: 0.3287, 平均三元组损失: 0.1591
+2025-10-28 18:42:07 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3240, 交叉熵损失: 0.3085, 三元组损失: 0.0895
+2025-10-28 18:42:35 - [训练] - INFO - train:58 - 批次 20, 损失: 0.3100, 交叉熵损失: 0.2980, 三元组损失: 0.0457
+2025-10-28 18:42:42 - [训练] - INFO - train:76 - Epoch 5/10, 平均损失: 0.3218, 平均交叉熵损失: 0.3078, 平均三元组损失: 0.0686
+2025-10-28 18:43:13 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2974, 交叉熵损失: 0.2876, 三元组损失: 0.0209
+2025-10-28 18:43:41 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2965, 交叉熵损失: 0.2860, 三元组损失: 0.0267
+2025-10-28 18:43:48 - [训练] - INFO - train:76 - Epoch 6/10, 平均损失: 0.2997, 平均交叉熵损失: 0.2886, 平均三元组损失: 0.0324
+2025-10-28 18:44:19 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2882, 交叉熵损失: 0.2770, 三元组损失: 0.0334
+2025-10-28 18:44:47 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2759, 交叉熵损失: 0.2661, 三元组损失: 0.0243
+2025-10-28 18:44:54 - [训练] - INFO - train:76 - Epoch 7/10, 平均损失: 0.2811, 平均交叉熵损失: 0.2716, 平均三元组损失: 0.0230
+2025-10-28 18:45:25 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2619, 交叉熵损失: 0.2536, 三元组损失: 0.0144
+2025-10-28 18:45:53 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2622, 交叉熵损失: 0.2518, 三元组损失: 0.0356
+2025-10-28 18:46:01 - [训练] - INFO - train:76 - Epoch 8/10, 平均损失: 0.2648, 平均交叉熵损失: 0.2564, 平均三元组损失: 0.0174
+2025-10-28 18:46:31 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2525, 交叉熵损失: 0.2443, 三元组损失: 0.0182
+2025-10-28 18:47:00 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2516, 交叉熵损失: 0.2436, 三元组损失: 0.0191
+2025-10-28 18:47:07 - [训练] - INFO - train:76 - Epoch 9/10, 平均损失: 0.2508, 平均交叉熵损失: 0.2430, 平均三元组损失: 0.0185
+2025-10-28 18:47:38 - [训练] - INFO - train:58 - 批次 10, 损失: 0.2336, 交叉熵损失: 0.2265, 三元组损失: 0.0137
+2025-10-28 18:48:06 - [训练] - INFO - train:58 - 批次 20, 损失: 0.2327, 交叉熵损失: 0.2263, 三元组损失: 0.0090
+2025-10-28 18:48:13 - [训练] - INFO - train:76 - Epoch 10/10, 平均损失: 0.2372, 平均交叉熵损失: 0.2302, 平均三元组损失: 0.0171
+2025-10-28 18:48:14 - [训练] - INFO - train:112 - 配置参数{'train_batch_size': 256, 'test_batch_size': 256, 'max_seq_len': 128, 'learning_rate': 0.0001, 'weight_decay': 1e-05, 'vocab_size': 50, 'feat_dim': 256, 'sup_ratio': 1.0, 'noise_ratio': 0.0, 'semantic_evo_ratio': 0.2, 'sequence_evo_ratio': 0.05, 'num_epochs': 10, 'fusion_method': 'concat', 'lambda_triplet': 1.0, 'margin': 1.0, 'temperature': 0.5}
+2025-10-28 18:48:34 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/HDFS/triplet_model.pth
+2025-10-28 18:48:38 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 18:48:38 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 18:48:38 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 18:48:46 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 18:48:46 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 18:48:46 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 19:02:18 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-28 19:02:18 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-28 19:02:18 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 19:18:31 - [测试] - INFO - test:96 - 
+测试集性能结果:
+总样本数: 569310, 正确预测数: 566853
+混淆矩阵 - TP: 16201, TN: 550652, FP: 1991, FN: 466
+精确率(Precision): 0.8906
+召回率(Recall): 0.9720
+F1分数: 0.9295
+
+2025-10-28 19:24:24 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/BGL/triplet_model.pth
+2025-10-28 19:24:31 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-28 19:24:31 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/BGL/test_data_235024.csv 完成，样本数：235024
+2025-10-28 19:24:31 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 19:25:17 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-28 19:25:17 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/BGL/train_data_2374.csv 完成，样本数：2374
+2025-10-28 19:25:17 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 19:27:06 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-28 19:27:06 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/BGL/test_data_235024.csv 完成，样本数：235024
+2025-10-28 19:27:06 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 19:36:42 - [测试] - INFO - test:96 - 
+测试集性能结果:
+总样本数: 235024, 正确预测数: 232928
+混淆矩阵 - TP: 18094, TN: 214834, FP: 132, FN: 1964
+精确率(Precision): 0.9928
+召回率(Recall): 0.9021
+F1分数: 0.9453
+
+2025-10-28 19:39:05 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-28 19:39:05 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/BGL/train_data_2374.csv 完成，样本数：2374
+2025-10-28 19:39:05 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.2, 序列增强：0.2
+2025-10-28 19:39:34 - [训练] - INFO - train:58 - 批次 10, 损失: 0.6356, 交叉熵损失: 0.5663, 三元组损失: 0.8095
+2025-10-28 19:39:34 - [训练] - INFO - train:76 - Epoch 1/10, 平均损失: 0.6993, 平均交叉熵损失: 0.6240, 平均三元组损失: 0.8628
+2025-10-28 19:40:02 - [训练] - INFO - train:58 - 批次 10, 损失: 0.5397, 交叉熵损失: 0.4766, 三元组损失: 0.7446
+2025-10-28 19:40:03 - [训练] - INFO - train:76 - Epoch 2/10, 平均损失: 0.5731, 平均交叉熵损失: 0.5088, 平均三元组损失: 0.7504
+2025-10-28 19:40:32 - [训练] - INFO - train:58 - 批次 10, 损失: 0.4794, 交叉熵损失: 0.4252, 三元组损失: 0.6091
+2025-10-28 19:40:32 - [训练] - INFO - train:76 - Epoch 3/10, 平均损失: 0.4988, 平均交叉熵损失: 0.4451, 平均三元组损失: 0.6087
+2025-10-28 19:41:01 - [训练] - INFO - train:58 - 批次 10, 损失: 0.4210, 交叉熵损失: 0.3759, 三元组损失: 0.5042
+2025-10-28 19:41:02 - [训练] - INFO - train:76 - Epoch 4/10, 平均损失: 0.4529, 平均交叉熵损失: 0.4063, 平均三元组损失: 0.5166
+2025-10-28 19:41:31 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3968, 交叉熵损失: 0.3589, 三元组损失: 0.4227
+2025-10-28 19:41:32 - [训练] - INFO - train:76 - Epoch 5/10, 平均损失: 0.4242, 平均交叉熵损失: 0.3826, 平均三元组损失: 0.4544
+2025-10-28 19:42:01 - [训练] - INFO - train:58 - 批次 10, 损失: 0.4217, 交叉熵损失: 0.3821, 三元组损失: 0.4418
+2025-10-28 19:42:02 - [训练] - INFO - train:76 - Epoch 6/10, 平均损失: 0.4063, 平均交叉熵损失: 0.3689, 平均三元组损失: 0.4015
+2025-10-28 19:42:31 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3752, 交叉熵损失: 0.3433, 三元组损失: 0.3249
+2025-10-28 19:42:32 - [训练] - INFO - train:76 - Epoch 7/10, 平均损失: 0.3864, 平均交叉熵损失: 0.3538, 平均三元组损失: 0.3365
+2025-10-28 19:43:01 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3581, 交叉熵损失: 0.3310, 三元组损失: 0.2900
+2025-10-28 19:43:01 - [训练] - INFO - train:76 - Epoch 8/10, 平均损失: 0.3709, 平均交叉熵损失: 0.3413, 平均三元组损失: 0.3037
+2025-10-28 19:43:31 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3558, 交叉熵损失: 0.3299, 三元组损失: 0.2541
+2025-10-28 19:43:31 - [训练] - INFO - train:76 - Epoch 9/10, 平均损失: 0.3578, 平均交叉熵损失: 0.3306, 平均三元组损失: 0.2728
+2025-10-28 19:44:01 - [训练] - INFO - train:58 - 批次 10, 损失: 0.3459, 交叉熵损失: 0.3206, 三元组损失: 0.2563
+2025-10-28 19:44:01 - [训练] - INFO - train:76 - Epoch 10/10, 平均损失: 0.3426, 平均交叉熵损失: 0.3195, 平均三元组损失: 0.2228
+2025-10-28 19:44:01 - [训练] - INFO - train:113 - 配置参数{'train_batch_size': 256, 'test_batch_size': 256, 'max_seq_len': 128, 'learning_rate': 0.0001, 'weight_decay': 1e-05, 'vocab_size': 500, 'feat_dim': 256, 'sup_ratio': 1.0, 'noise_ratio': 0.0, 'semantic_evo_ratio': 0.2, 'sequence_evo_ratio': 0.2, 'num_epochs': 10, 'fusion_method': 'weighted_sum', 'lambda_triplet': 1.0, 'margin': 1.0, 'temperature': 0.5}
+2025-10-28 19:47:17 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/BGL/triplet_model.pth
+2025-10-28 19:47:24 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-28 19:47:24 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/BGL/test_data_235024.csv 完成，样本数：235024
+2025-10-28 19:47:24 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-28 19:58:12 - [测试] - INFO - test:96 - 
+测试集性能结果:
+总样本数: 235024, 正确预测数: 229877
+混淆矩阵 - TP: 15535, TN: 214342, FP: 624, FN: 4523
+精确率(Precision): 0.9614
+召回率(Recall): 0.7745
+F1分数: 0.8579
+

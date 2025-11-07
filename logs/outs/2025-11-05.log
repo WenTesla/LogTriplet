@@ -1,0 +1,6 @@
+2025-11-05 10:43:44 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2350, 标签分布: {0: 2135, 1: 215}
+2025-11-05 10:43:44 - config - INFO - triplet_dataset:279 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/BGL/val_data.csv 完成，样本数：2350
+2025-11-05 10:43:44 - config - INFO - triplet_dataset:280 - batch_size：256, max_seq_len：200, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-11-05 10:47:57 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2350, 标签分布: {0: 2135, 1: 215}
+2025-11-05 10:47:57 - config - INFO - triplet_dataset:279 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/BGL/val_data.csv 完成，样本数：2350
+2025-11-05 10:47:57 - config - INFO - triplet_dataset:280 - batch_size：256, max_seq_len：200, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0

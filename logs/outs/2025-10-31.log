@@ -1,0 +1,68 @@
+2025-10-31 11:57:18 - config - INFO - pre_process:431 - 划分数据集完成, 训练集大小: 10000, 测试集大小: 980100
+2025-10-31 11:58:37 - config - INFO - pre_process:431 - 划分数据集完成, 训练集大小: 10000, 测试集大小: 980100
+2025-10-31 11:58:37 - config - INFO - pre_process:432 - 训练集中正样本数(异常): 2439, 负样本数(正常): 7561
+2025-10-31 11:58:37 - config - INFO - pre_process:433 - 测试集中正样本数(异常): 231274, 负样本数(正常): 748826
+2025-10-31 11:58:37 - config - INFO - pre_process:434 - 验证集中正样本数(异常): 2383, 负样本数(正常): 7517
+2025-10-31 12:00:33 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 10000, 标签分布: {0: 7561, 1: 2439}
+2025-10-31 12:00:33 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/Thunderbird_20M/train_data_10000.csv 完成，样本数：10000
+2025-10-31 12:00:33 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-31 12:02:12 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 10000, 标签分布: {0: 7561, 1: 2439}
+2025-10-31 12:02:12 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/Thunderbird_20M/train_data_10000.csv 完成，样本数：10000
+2025-10-31 12:02:12 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-31 12:04:08 - [训练] - INFO - train:80 - Epoch 1/40, 平均损失: 0.4865, 平均交叉熵损失: 0.4569, 平均三元组损失: 0.3257
+2025-10-31 12:06:05 - [训练] - INFO - train:80 - Epoch 2/40, 平均损失: 0.3360, 平均交叉熵损失: 0.3299, 平均三元组损失: 0.0516
+2025-10-31 12:08:00 - [训练] - INFO - train:80 - Epoch 3/40, 平均损失: 0.2991, 平均交叉熵损失: 0.2967, 平均三元组损失: 0.0129
+2025-10-31 12:09:58 - [训练] - INFO - train:80 - Epoch 4/40, 平均损失: 0.2712, 平均交叉熵损失: 0.2696, 平均三元组损失: 0.0063
+2025-10-31 12:11:53 - [训练] - INFO - train:80 - Epoch 5/40, 平均损失: 0.2465, 平均交叉熵损失: 0.2451, 平均三元组损失: 0.0038
+2025-10-31 12:13:50 - [训练] - INFO - train:80 - Epoch 6/40, 平均损失: 0.2247, 平均交叉熵损失: 0.2234, 平均三元组损失: 0.0032
+2025-10-31 12:15:46 - [训练] - INFO - train:80 - Epoch 7/40, 平均损失: 0.2049, 平均交叉熵损失: 0.2037, 平均三元组损失: 0.0028
+2025-10-31 12:17:44 - [训练] - INFO - train:80 - Epoch 8/40, 平均损失: 0.1871, 平均交叉熵损失: 0.1860, 平均三元组损失: 0.0021
+2025-10-31 12:19:42 - [训练] - INFO - train:80 - Epoch 9/40, 平均损失: 0.1715, 平均交叉熵损失: 0.1704, 平均三元组损失: 0.0021
+2025-10-31 12:21:38 - [训练] - INFO - train:80 - Epoch 10/40, 平均损失: 0.1573, 平均交叉熵损失: 0.1562, 平均三元组损失: 0.0022
+2025-10-31 12:23:35 - [训练] - INFO - train:80 - Epoch 11/40, 平均损失: 0.1449, 平均交叉熵损失: 0.1437, 平均三元组损失: 0.0024
+2025-10-31 12:25:33 - [训练] - INFO - train:80 - Epoch 12/40, 平均损失: 0.1334, 平均交叉熵损失: 0.1323, 平均三元组损失: 0.0019
+2025-10-31 12:27:32 - [训练] - INFO - train:80 - Epoch 13/40, 平均损失: 0.1233, 平均交叉熵损失: 0.1222, 平均三元组损失: 0.0020
+2025-10-31 12:29:29 - [训练] - INFO - train:80 - Epoch 14/40, 平均损失: 0.1143, 平均交叉熵损失: 0.1132, 平均三元组损失: 0.0018
+2025-10-31 12:31:27 - [训练] - INFO - train:80 - Epoch 15/40, 平均损失: 0.1062, 平均交叉熵损失: 0.1051, 平均三元组损失: 0.0015
+2025-10-31 12:33:22 - [训练] - INFO - train:80 - Epoch 16/40, 平均损失: 0.0987, 平均交叉熵损失: 0.0976, 平均三元组损失: 0.0021
+2025-10-31 12:35:20 - [训练] - INFO - train:80 - Epoch 17/40, 平均损失: 0.0921, 平均交叉熵损失: 0.0910, 平均三元组损失: 0.0015
+2025-10-31 12:37:18 - [训练] - INFO - train:80 - Epoch 18/40, 平均损失: 0.0861, 平均交叉熵损失: 0.0849, 平均三元组损失: 0.0024
+2025-10-31 12:39:16 - [训练] - INFO - train:80 - Epoch 19/40, 平均损失: 0.0805, 平均交叉熵损失: 0.0794, 平均三元组损失: 0.0013
+2025-10-31 12:41:12 - [训练] - INFO - train:80 - Epoch 20/40, 平均损失: 0.0755, 平均交叉熵损失: 0.0745, 平均三元组损失: 0.0014
+2025-10-31 12:43:10 - [训练] - INFO - train:80 - Epoch 21/40, 平均损失: 0.0709, 平均交叉熵损失: 0.0699, 平均三元组损失: 0.0011
+2025-10-31 12:45:08 - [训练] - INFO - train:80 - Epoch 22/40, 平均损失: 0.0671, 平均交叉熵损失: 0.0660, 平均三元组损失: 0.0020
+2025-10-31 12:47:05 - [训练] - INFO - train:80 - Epoch 23/40, 平均损失: 0.0630, 平均交叉熵损失: 0.0619, 平均三元组损失: 0.0013
+2025-10-31 12:49:02 - [训练] - INFO - train:80 - Epoch 24/40, 平均损失: 0.0595, 平均交叉熵损失: 0.0585, 平均三元组损失: 0.0010
+2025-10-31 12:51:00 - [训练] - INFO - train:80 - Epoch 25/40, 平均损失: 0.0563, 平均交叉熵损失: 0.0552, 平均三元组损失: 0.0017
+2025-10-31 12:52:57 - [训练] - INFO - train:80 - Epoch 26/40, 平均损失: 0.0533, 平均交叉熵损失: 0.0522, 平均三元组损失: 0.0014
+2025-10-31 12:54:55 - [训练] - INFO - train:80 - Epoch 27/40, 平均损失: 0.0505, 平均交叉熵损失: 0.0495, 平均三元组损失: 0.0015
+2025-10-31 12:56:52 - [训练] - INFO - train:80 - Epoch 28/40, 平均损失: 0.0480, 平均交叉熵损失: 0.0470, 平均三元组损失: 0.0013
+2025-10-31 12:58:47 - [训练] - INFO - train:80 - Epoch 29/40, 平均损失: 0.0456, 平均交叉熵损失: 0.0446, 平均三元组损失: 0.0014
+2025-10-31 13:00:42 - [训练] - INFO - train:80 - Epoch 30/40, 平均损失: 0.0434, 平均交叉熵损失: 0.0424, 平均三元组损失: 0.0012
+2025-10-31 13:02:40 - [训练] - INFO - train:80 - Epoch 31/40, 平均损失: 0.0414, 平均交叉熵损失: 0.0404, 平均三元组损失: 0.0010
+2025-10-31 13:04:36 - [训练] - INFO - train:80 - Epoch 32/40, 平均损失: 0.0396, 平均交叉熵损失: 0.0385, 平均三元组损失: 0.0018
+2025-10-31 13:06:34 - [训练] - INFO - train:80 - Epoch 33/40, 平均损失: 0.0378, 平均交叉熵损失: 0.0367, 平均三元组损失: 0.0015
+2025-10-31 13:08:32 - [训练] - INFO - train:80 - Epoch 34/40, 平均损失: 0.0360, 平均交叉熵损失: 0.0350, 平均三元组损失: 0.0012
+2025-10-31 13:10:30 - [训练] - INFO - train:80 - Epoch 35/40, 平均损失: 0.0347, 平均交叉熵损失: 0.0335, 平均三元组损失: 0.0036
+2025-10-31 13:12:27 - [训练] - INFO - train:80 - Epoch 36/40, 平均损失: 0.0332, 平均交叉熵损失: 0.0321, 平均三元组损失: 0.0016
+2025-10-31 13:14:24 - [训练] - INFO - train:80 - Epoch 37/40, 平均损失: 0.0318, 平均交叉熵损失: 0.0307, 平均三元组损失: 0.0018
+2025-10-31 13:16:22 - [训练] - INFO - train:80 - Epoch 38/40, 平均损失: 0.0304, 平均交叉熵损失: 0.0294, 平均三元组损失: 0.0011
+2025-10-31 13:18:20 - [训练] - INFO - train:80 - Epoch 39/40, 平均损失: 0.0293, 平均交叉熵损失: 0.0282, 平均三元组损失: 0.0015
+2025-10-31 13:20:15 - [训练] - INFO - train:80 - Epoch 40/40, 平均损失: 0.0282, 平均交叉熵损失: 0.0271, 平均三元组损失: 0.0015
+2025-10-31 13:20:16 - [训练] - INFO - train:118 - 配置参数{'train_batch_size': 256, 'test_batch_size': 256, 'max_seq_len': 128, 'learning_rate': 0.0001, 'weight_decay': 1e-05, 'vocab_size': 1500, 'feat_dim': 256, 'sup_ratio': 1.0, 'noise_ratio': 0.0, 'semantic_evo_ratio': 0.0, 'sequence_evo_ratio': 0.0, 'num_epochs': 40, 'fusion_method': 'concat', 'lambda_triplet': 1.0, 'margin': 1.0, 'temperature': 0.5}
+2025-10-31 13:22:07 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/Thunderbird_20M/triplet_model.pth
+2025-10-31 13:22:47 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 980100, 标签分布: {0: 748826, 1: 231274}
+2025-10-31 13:22:47 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/Thunderbird_20M/test_data_980100.csv 完成，样本数：980100
+2025-10-31 13:22:47 - config - INFO - triplet_dataset:298 - batch_size：512, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-31 14:07:23 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/Thunderbird_20M/triplet_model.pth
+2025-10-31 14:08:03 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 980100, 标签分布: {0: 748826, 1: 231274}
+2025-10-31 14:08:03 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/Thunderbird_20M/test_data_980100.csv 完成，样本数：980100
+2025-10-31 14:08:03 - config - INFO - triplet_dataset:298 - batch_size：512, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-31 14:32:08 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/Thunderbird_20M/triplet_model.pth
+2025-10-31 14:32:49 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 980100, 标签分布: {0: 748826, 1: 231274}
+2025-10-31 14:32:49 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/Thunderbird_20M/test_data_980100.csv 完成，样本数：980100
+2025-10-31 14:32:49 - config - INFO - triplet_dataset:298 - batch_size：256, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-31 15:38:40 - [测试] - INFO - test:149 - Loaded model weights from /home/zhangbowen/workspace/LogConus/models/conus/checkpoints/Thunderbird_20M/triplet_model.pth
+2025-10-31 15:39:20 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 980100, 标签分布: {0: 748826, 1: 231274}
+2025-10-31 15:39:20 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/Thunderbird_20M/test_data_980100.csv 完成，样本数：980100
+2025-10-31 15:39:20 - config - INFO - triplet_dataset:298 - batch_size：128, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0

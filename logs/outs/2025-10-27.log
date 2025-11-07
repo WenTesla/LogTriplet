@@ -1,0 +1,71 @@
+2025-10-27 10:57:25 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 10:57:25 - config - INFO - triplet_dataset:280 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 10:57:25 - config - INFO - triplet_dataset:281 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.1
+2025-10-27 10:59:54 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 10:59:54 - config - INFO - triplet_dataset:280 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 10:59:54 - config - INFO - triplet_dataset:281 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.1
+2025-10-27 11:06:02 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 11:06:02 - config - INFO - triplet_dataset:280 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 11:06:02 - config - INFO - triplet_dataset:281 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.1
+2025-10-27 11:10:47 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 11:10:47 - config - INFO - triplet_dataset:280 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 11:10:47 - config - INFO - triplet_dataset:281 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.1
+2025-10-27 11:13:35 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 11:13:35 - config - INFO - triplet_dataset:280 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 11:13:35 - config - INFO - triplet_dataset:281 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.0
+2025-10-27 12:26:03 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 12:26:03 - config - INFO - triplet_dataset:280 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 12:26:03 - config - INFO - triplet_dataset:281 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.0
+2025-10-27 13:15:52 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 13:15:52 - config - INFO - triplet_dataset:297 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 13:15:52 - config - INFO - triplet_dataset:298 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.0
+2025-10-27 13:16:43 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 13:16:43 - config - INFO - triplet_dataset:297 - 加载三元组数据 f:\Log\LogConus\output\BGL\train_data_2374.csv 完成，样本数：2374
+2025-10-27 13:16:43 - config - INFO - triplet_dataset:298 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.1
+2025-10-27 14:22:51 - [训练] - INFO - train:71 - Epoch 1/10, 平均损失: 0.0046, 平均交叉熵损失: 0.0040, 平均三元组损失: 0.0070
+2025-10-27 15:28:54 - [训练] - INFO - train:71 - Epoch 2/10, 平均损失: 0.0081, 平均交叉熵损失: 0.0071, 平均三元组损失: 0.0108
+2025-10-27 16:35:19 - [训练] - INFO - train:71 - Epoch 3/10, 平均损失: 0.0128, 平均交叉熵损失: 0.0113, 平均三元组损失: 0.0159
+2025-10-27 16:41:30 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-27 16:41:30 - config - INFO - triplet_dataset:297 - 加载单样本数据 f:\Log\LogConus\output\BGL\test_data_235024.csv 完成，样本数：235024
+2025-10-27 16:41:30 - config - INFO - triplet_dataset:298 - batch_size：64, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-27 16:45:21 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-27 16:45:21 - config - INFO - triplet_dataset:297 - 加载单样本数据 f:\Log\LogConus\output\BGL\test_data_235024.csv 完成，样本数：235024
+2025-10-27 16:45:21 - config - INFO - triplet_dataset:298 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-27 18:06:00 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-27 18:06:00 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/桌面/LogConus1/LogConus/output/BGL/test_data_235024.csv 完成，样本数：235024
+2025-10-27 18:06:00 - config - INFO - triplet_dataset:298 - batch_size：128, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-27 18:15:15 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-27 18:15:15 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/桌面/LogConus1/LogConus/output/BGL/test_data_235024.csv 完成，样本数：235024
+2025-10-27 18:15:15 - config - INFO - triplet_dataset:298 - batch_size：128, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-27 18:28:32 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 2374, 标签分布: {0: 2171, 1: 203}
+2025-10-27 18:28:32 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/桌面/LogConus1/LogConus/output/BGL/train_data_2374.csv 完成，样本数：2374
+2025-10-27 18:28:32 - config - INFO - triplet_dataset:298 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.2
+2025-10-27 18:28:59 - [训练] - INFO - train:77 - Epoch 1/10, 平均损失: 0.4885, 平均交叉熵损失: 0.4337, 平均三元组损失: 0.6190
+2025-10-27 18:29:27 - [训练] - INFO - train:77 - Epoch 2/10, 平均损失: 0.3165, 平均交叉熵损失: 0.2998, 平均三元组损失: 0.1559
+2025-10-27 18:29:55 - [训练] - INFO - train:77 - Epoch 3/10, 平均损失: 0.2561, 平均交叉熵损失: 0.2451, 平均三元组损失: 0.1023
+2025-10-27 18:30:23 - [训练] - INFO - train:77 - Epoch 4/10, 平均损失: 0.2190, 平均交叉熵损失: 0.2090, 平均三元组损失: 0.0936
+2025-10-27 18:30:51 - [训练] - INFO - train:77 - Epoch 5/10, 平均损失: 0.1901, 平均交叉熵损失: 0.1795, 平均三元组损失: 0.1000
+2025-10-27 18:31:20 - [训练] - INFO - train:77 - Epoch 6/10, 平均损失: 0.1705, 平均交叉熵损失: 0.1602, 平均三元组损失: 0.0934
+2025-10-27 18:31:48 - [训练] - INFO - train:77 - Epoch 7/10, 平均损失: 0.1494, 平均交叉熵损失: 0.1399, 平均三元组损失: 0.0835
+2025-10-27 18:32:16 - [训练] - INFO - train:77 - Epoch 8/10, 平均损失: 0.1269, 平均交叉熵损失: 0.1209, 平均三元组损失: 0.0453
+2025-10-27 18:32:44 - [训练] - INFO - train:77 - Epoch 9/10, 平均损失: 0.1173, 平均交叉熵损失: 0.1113, 平均三元组损失: 0.0428
+2025-10-27 18:33:13 - [训练] - INFO - train:77 - Epoch 10/10, 平均损失: 0.1062, 平均交叉熵损失: 0.1000, 平均三元组损失: 0.0449
+2025-10-27 18:53:33 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 235024, 标签分布: {0: 214966, 1: 20058}
+2025-10-27 18:53:33 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/BGL/test_data_235024.csv 完成，样本数：235024
+2025-10-27 18:53:33 - config - INFO - triplet_dataset:298 - batch_size：128, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
+2025-10-27 19:07:07 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 5751, 标签分布: {0: 5580, 1: 171}
+2025-10-27 19:07:07 - config - INFO - triplet_dataset:297 - 加载三元组数据 /home/zhangbowen/workspace/LogConus/output/HDFS/train_data_5751.csv 完成，样本数：5751
+2025-10-27 19:07:07 - config - INFO - triplet_dataset:298 - batch_size：32, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.3, 序列增强：0.2
+2025-10-27 19:08:12 - [训练] - INFO - train:77 - Epoch 1/10, 平均损失: 0.3488, 平均交叉熵损失: 0.3099, 平均三元组损失: 0.4076
+2025-10-27 19:09:18 - [训练] - INFO - train:77 - Epoch 2/10, 平均损失: 0.2009, 平均交叉熵损失: 0.1898, 平均三元组损失: 0.0671
+2025-10-27 19:10:25 - [训练] - INFO - train:77 - Epoch 3/10, 平均损失: 0.1360, 平均交叉熵损失: 0.1299, 平均三元组损失: 0.0162
+2025-10-27 19:11:31 - [训练] - INFO - train:77 - Epoch 4/10, 平均损失: 0.1021, 平均交叉熵损失: 0.0962, 平均三元组损失: 0.0172
+2025-10-27 19:12:38 - [训练] - INFO - train:77 - Epoch 5/10, 平均损失: 0.0792, 平均交叉熵损失: 0.0738, 平均三元组损失: 0.0150
+2025-10-27 19:13:44 - [训练] - INFO - train:77 - Epoch 6/10, 平均损失: 0.0657, 平均交叉熵损失: 0.0595, 平均三元组损失: 0.0221
+2025-10-27 19:14:51 - [训练] - INFO - train:77 - Epoch 7/10, 平均损失: 0.0519, 平均交叉熵损失: 0.0466, 平均三元组损失: 0.0119
+2025-10-27 19:15:58 - [训练] - INFO - train:77 - Epoch 8/10, 平均损失: 0.0413, 平均交叉熵损失: 0.0369, 平均三元组损失: 0.0071
+2025-10-27 19:17:04 - [训练] - INFO - train:77 - Epoch 9/10, 平均损失: 0.0355, 平均交叉熵损失: 0.0315, 平均三元组损失: 0.0068
+2025-10-27 19:18:11 - [训练] - INFO - train:77 - Epoch 10/10, 平均损失: 0.0366, 平均交叉熵损失: 0.0300, 平均三元组损失: 0.0237
+2025-10-27 19:19:10 - config - INFO - triplet_dataset:78 - 三元组数据集构建完成，总样本数: 569310, 标签分布: {0: 552643, 1: 16667}
+2025-10-27 19:19:10 - config - INFO - triplet_dataset:297 - 加载单样本数据 /home/zhangbowen/workspace/LogConus/output/HDFS/test_data_569310.csv 完成，样本数：569310
+2025-10-27 19:19:10 - config - INFO - triplet_dataset:298 - batch_size：128, max_seq_len：128, 监督比例：1.0, 噪声比例：0.0, 语义增强：0.0, 序列增强：0.0
